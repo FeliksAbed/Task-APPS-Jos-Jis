@@ -1,0 +1,6 @@
+{
+  "name": "Tasks",
+  "description": "A modern, responsive To-Do Application inspired by Google Tasks and TickTick.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
